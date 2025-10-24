@@ -1,2 +1,2 @@
-# virus-prank-fake-you-are-an-idiot-
-virus and shit
+#prank-fake-you-are-an-idiot-
+fake you are an idiot vrisu js spamming stuff
